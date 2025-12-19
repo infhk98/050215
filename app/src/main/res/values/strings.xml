@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">xmm11</string>
+    <string name="splash_text"><i>Лучшее приложение \n
+        о погоде!</i> </string>
+    <string name="splash_sub">Загрузка...</string>
+    <string name="choose">Выберите город</string>
+</resources>
